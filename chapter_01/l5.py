@@ -1,0 +1,3 @@
+# A script that does one thing after another is...
+
+# Ans: imperative

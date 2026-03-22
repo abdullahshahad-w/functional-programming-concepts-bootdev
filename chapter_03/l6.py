@@ -1,0 +1,3 @@
+# A pure function can...
+
+# Ans: Mutate its local variables

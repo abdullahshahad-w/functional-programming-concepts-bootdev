@@ -1,0 +1,3 @@
+# Pure functions...
+
+# Ans: are easier to debug, read and test

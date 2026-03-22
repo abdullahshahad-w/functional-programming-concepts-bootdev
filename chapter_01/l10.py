@@ -1,0 +1,3 @@
+# Functional and OOP programming are all about...
+
+# Ans: Writing cleaner codes

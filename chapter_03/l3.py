@@ -1,0 +1,3 @@
+# Example 2 is...
+
+# Ans: Impure because is effects state in an outer scope

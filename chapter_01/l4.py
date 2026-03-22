@@ -1,0 +1,3 @@
+# CSS is typically...
+
+# Ans: Declarative

@@ -1,0 +1,3 @@
+# Example 3 is...
+
+# Ans: Impure because it is non-deterministic

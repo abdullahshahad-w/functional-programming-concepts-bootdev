@@ -1,0 +1,3 @@
+# A function that changes nonlocal variables...
+
+# Ans: not a pure function

@@ -1,0 +1,3 @@
+# Example 1 is...
+
+# Ans: Pure
